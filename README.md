@@ -17,7 +17,7 @@
 ![Custom ROM](https://img.shields.io/badge/Custom_ROM-C71A36?style=for-the-badge&logo=android&logoColor=white)
 
 <p align="center">
-  <strong>also got linux bc im poor</strong>
+  <strong>oh, also i got linux cuz im cool lol</strong>
 </p>
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -25,7 +25,7 @@
 ![Hyprland](https://img.shields.io/badge/Hyprland-00A8CC?style=for-the-badge&logo=hyprland&logoColor=white)
 
 <p align="center">
-  <strong>idk anything else cuz im broke :<</strong>
+  <strong>idk anything else bc im a dumbass who's too lazy to learn smth:<</strong>
 </p>
 
 </div>
